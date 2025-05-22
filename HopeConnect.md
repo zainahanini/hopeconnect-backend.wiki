@@ -2,6 +2,7 @@
 
 HopeConnect is a backend API system created to bring help and hope to orphaned children in Gaza after the war. Designed using Node.js and MySQL (via XAMPP), the project follows the MVC (Model-View-Controller) architecture to ensure a clean separation between data, logic, and routing. The system connects donors, sponsors, volunteers, and orphanages in one secure and efficient platform to make sure support is delivered with transparency and care.
 
+![](https://github.com/zainahanini/HopeConnect/blob/main/wiki_images/Hope%20Connect%20_an%20orphan%20supporting%20system%20in%20gaza.jpg)
 
 # 📘 Project Description
 The main idea behind HopeConnect is simple: build a reliable and user-friendly backend that manages sponsorships, donations, volunteers, and real-time updates for orphans in need. From handling financial donations securely, to matching volunteers with orphanage needs, every feature in this system is designed to make meaningful support easy to offer and easy to track. Our goal is to provide a solid digital infrastructure to power compassion and action.
@@ -64,6 +65,8 @@ Here’s why Node.js was the perfect match:
  In short, Node.js gave us the speed, flexibility, and power we needed to build a platform that’s not just functional, but ready to make a real difference.
 
 # 📁 Project Structure 
+![](https://github.com/zainahanini/HopeConnect/blob/main/wiki_images/cdcd.png)
+
 HopeConnect follows a well-organized folder structure based on the MVC (Model-View-Controller) pattern. Each folder has a clear responsibility, which helps keep the code clean, maintainable, and scalable.
 Here’s what each part of the project does:
 ### app.js
