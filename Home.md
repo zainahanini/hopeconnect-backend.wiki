@@ -100,6 +100,6 @@ These files define project metadata, dependencies, and scripts. They help manage
 
 
 #  🪢 UML Diagram
-
+![](https://github.com/zainahanini/HopeConnect/blob/main/wiki_images/Screenshot_2025-05-22_010015.png)
 
 
