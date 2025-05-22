@@ -51,6 +51,9 @@ We’ve taken data privacy seriously. Passwords are never stored in plain text, 
 ### **🧪 Testing and Version Control**
 We used Git for version control, creating feature branches and using pull requests for safe merging and collaboration. Testing was done using Postman, manual walkthroughs, and unit tests to ensure that each route and feature behaves as expected.
 
+#🌐 External API Integrations
+The project integrates multiple external APIs to enhance functionality and improve the user experience. Stripe is used to securely handle online donations and payment processing. GNews provides real-time news articles relevant to gaza orphans, helping users stay informed. Betterplace enables synchronization with verified charity projects and external fundraising efforts. EmailJS automates email notifications for donors and administrators without requiring a dedicated backend email server. Google Maps API is used for calculating distances between donors and delivery agents to support efficient, location-based delivery assignments.
+
 # 👩🏻‍💻 Why did we use Node.js?  
 We chose Node.js as the backend technology for HopeConnect because it’s fast, efficient, and ideal for building modern web platforms that serve a lot of users at once , just like ours!
 
