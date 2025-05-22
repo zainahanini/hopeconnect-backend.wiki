@@ -97,7 +97,7 @@ These files define project metadata, dependencies, and scripts. They help manage
 
 
 # 🌟 API Documentation
-
+The API is fully documented using Postman. Once the backend server is running, you can access the documentation by navigating to the [API documentation URL](https://documenter.getpostman.com/view/44779007/2sB2qaiMHF). It provides comprehensive details on all available endpoints, including request parameters, response formats, and example requests and responses.
 
 #  🪢 UML Diagram
 ![](https://github.com/zainahanini/HopeConnect/blob/main/wiki_images/Screenshot_2025-05-22_010015.png)
