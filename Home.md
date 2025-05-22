@@ -12,7 +12,7 @@ We chose Node.js because it’s fast, scalable, and perfect for RESTful APIs. Co
 
 ### 👥 User Roles and Management
 
-Users in HopeConnect can register with their email and password and are assigned roles like donor, sponsor, volunteer, orphanage staff, driver or admin. You can’t register as an admin directly, only existing admins have the power to promote others. Admins have access to sensitive parts of the system and can manage user accounts, delete or update users, and moderate content. Every user receives a secure token (JWT) upon login, which is required to access protected routes. This ensures that only authorized users can perform sensitive actions.
+Users in HopeConnect can register with their email and password and are assigned roles like donor, sponsor, volunteer, orphanage staff,driver or admin. You can’t register as an admin directly, only existing admins have the power to promote others. Admins have access to sensitive parts of the system and can manage user accounts, delete or update users, and moderate content. Every user receives a secure token (JWT) upon login, which is required to access protected routes. This ensures that only authorized users can perform sensitive actions.
 
 ### 👶🏻 Orphan Profiles and Sponsorships
 
@@ -61,7 +61,7 @@ Here’s why Node.js was the perfect match:
 * So many helpful tools: Thanks to npm, Node.js gives us access to thousands of ready-to-use packages, like tools for sending emails, handling payments, and making API calls. This saved us a lot of time and effort.
 * Easy to grow with: HopeConnect is designed to grow, more users, more orphanages, more impact. Node.js scales really well, so it can grow with us without performance issues.
 * Ready for the future: Even though we use standard REST APIs now, Node.js also supports real-time tools like WebSockets. That means we can easily add live chat, instant alerts, or notifications later on.
-* Big and helpful community: Node.js has a huge community of developers, which means tons of support, resources, and best practices — all of which helped us build HopeConnect faster and better.
+* Big and helpful community: Node.js has a huge community of developers, which means tons of support, resources, and best practices, all of which helped us build HopeConnect faster and better.
  In short, Node.js gave us the speed, flexibility, and power we needed to build a platform that’s not just functional, but ready to make a real difference.
 
 # 📁 Project Structure 
